@@ -4,7 +4,7 @@ set -euo pipefail
 DEFAULT_REF=develop
 REF="${DOKKU_SCRUBS_VERSION:-$DEFAULT_REF}"
 
-REPO_URL="https://github.com/belal-i/dokku-scrubs.git"
+REPO_URL="https://github.com/brianbelal/dokku-scrubs.git"
 INSTALL_ROOT="/usr/local"
 LIB_DIR="$INSTALL_ROOT/lib/dokku-scrubs"
 BIN_DIR="$INSTALL_ROOT/bin"
