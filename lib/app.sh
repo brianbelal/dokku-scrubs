@@ -87,8 +87,8 @@ map_port() {
   local app="$1"
   local nginx_port="$2"
 
-  if [[ ! -z "${APP_PORT_MAPPING[$app]}" ]]; then
-    local app_port="${APP_PORT_MAPPING[$app]}"
+  if [[ ! -z "${APP_PORT_MAPPING[$app]}" || "$nginx_port" -ne "$DEFAULT_NGINX_PORT" ]]; then
+    local app_port="${APP_PORT_MAPPING[$app]:-80}"
 
     if ! dokku ports:report "$app" --ports-map | grep -qF "http:${nginx_port}:${app_port}"; then
       dokku ports:add "$app" "http:${nginx_port}:${app_port}"
