@@ -30,10 +30,10 @@ curl -fsSL https://raw.githubusercontent.com/brianbelal/dokku-scrubs/master/inst
 
 ### Usage
 
-The following examples should be self explanatory, including also the _www._ subdomain
-alongside the apex domain.
+The following examples should be self explanatory.
 
-* Set up production ready WordPress site.
+* Set up production ready WordPress site, including also the _www._ subdomain
+  alongside the apex domain.
   ```
   dokku-scrubs --app wordpress --domain example.com --wwwsubdomain \
       --letsencrypt --email user@example.com
