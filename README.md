@@ -25,7 +25,7 @@ On your VPS, run:
 
 ```
 curl -fsSL https://raw.githubusercontent.com/brianbelal/dokku-scrubs/master/install.sh \
-    | DOKKU_SCRUBS_VERSION=develop bash
+    | DOKKU_SCRUBS_VERSION=v0.9.0 bash
 ```
 
 ### Usage

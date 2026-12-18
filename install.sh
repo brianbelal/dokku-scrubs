@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-DEFAULT_REF=develop
+DEFAULT_REF=v0.9.0
 REF="${DOKKU_SCRUBS_VERSION:-$DEFAULT_REF}"
 
 REPO_URL="https://github.com/brianbelal/dokku-scrubs.git"
